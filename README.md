@@ -1,1 +1,3 @@
-# 2026_TP2_N-07
+# MOBILESHOP - Plataforma de venta de celulares:
+
+## CARACTERISTICAS PRINCIPALES:
