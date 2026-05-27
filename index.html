@@ -3,29 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Pagina Web</title>
 </head>
 <body>
-<header>
-    <h1>MobileShop</h1>
-</header>
+ <!-- HEADER -->
+  <header>
+    <nav>
 
-<nav class="menu-navegacion">
-    <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-    </ul>
-</nav>
+      <div class="logo"> Apple</div>
 
-<main></main>
-    <h2>Bienvenido a MobileShop</h2>
-    <p>Tu tienda de móviles de confianza.</p>
-</main>
-<section>
-    <h2>Servicios</h2>
-    <p>Ofrecemos una amplia gama de servicios para satisfacer tus necesidades móviles.</p>
-</section>
+      <div class="menu">
+        <button onclick="mostrarPagina('inicio')">Inicio</button>
+        <button onclick="mostrarPagina('productos')">Productos</button>
+        <button onclick="mostrarPagina('reseñas')">Reseñas</button>
+        <button onclick="mostrarPagina('contacto')">Contacto</button>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="pagina activa">
+
+    <h1>Bienvenido a Apple Store</h1>
+
+    <p>
+      Explorá los últimos lanzamientos de Apple 
+    </p>
+
+    
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section id="productos" class="pagina">
+
+    <h1>Productos</h1>
+
+    <p>
+      Descubrí la nueva generación de iPhone.
+    </p>
+
+    <div class="productos">
+
+      <div class="card">
+        <img src="">
+
+        <h3>iPhone 16 Pro</h3>
+
+        <div class="precio">$1399</div>
+      </div>
+
+      <div class="card">
+        <img src="">
+
+        <h3>iPhone 16</h3>
+
+        <div class="precio">$1199</div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- RESEÑA -->
+  <section id="reseña" class="pagina">
+
+    <h1>Reseñas</h1>
+
+    <p>
+      Potencia profesional con Apple Silicon.
+    </p>
+
+    <div class="productos">
+
+      <div class="card">
+        <img src="">
+
+        <h3>MacBook Air</h3>
+
+        <div class="precio">$1599</div>
+      </div>
+
+      <div class="card">
+        <img src="">
+
+        <h3>MacBook Pro</h3>
+
+        <div class="precio">$2499</div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="pagina">
+
+    <h1>Contacto</h1>
+
+    <p>
+      Email: apple@store.com
+    </p>
+
+    <p>
+      Teléfono: +54 11 1234 5678
+    </p>
+
+  </section>
 
     <footer>
         <p>Felicitas Scarfo, Catalina Gonzalez, Avril Polvera y Sofia Streuli</p>
