@@ -1,122 +1,110 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobileShop</title>
     <link rel="stylesheet" href="style.css">
-    <title>Pagina Web</title>
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
 </head>
+
 <body>
- <!-- HEADER -->
-  <header>
-    <nav>
 
-      <div class="logo"> Apple</div>
+    <header>
+        <div class="logo">MOBILESHOP</div>
 
-      <div class="menu">
-        <button onclick="mostrarPagina('inicio')">Inicio</button>
-        <button onclick="mostrarPagina('productos')">Productos</button>
-        <button onclick="mostrarPagina('reseñas')">Reseñas</button>
-        <button onclick="mostrarPagina('contacto')">Contacto</button>
-      </div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#resenas">Reseñas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
 
-    </nav>
-  </header>
+    <section id="inicio" class="hero">
+        <div class="overlay">
+            <h1>iPhone 17 Pro Max</h1>
+            <p>Potencia. Elegancia. Innovación.</p>
+            <button>Comprar ahora</button>
+        </div>
+    </section>
 
-  <!-- INICIO -->
-  <section id="inicio" class="pagina activa">
+    <section id="productos">
+        <h2>Nuestros Equipos</h2>
 
-    <h1>Bienvenido a Apple Store</h1>
+        <div class="cards">
 
-    <p>
-      Explorá los últimos lanzamientos de Apple 
-    </p>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=600" alt="">
+                <h3>iPhone 16 Pro</h3>
+                <p>256GB • Titanio Negro</p>
+                <span>$1.299</span>
+            </div>
 
-    
-  </section>
+            <div class="card">
+                <img src="https://wallpapers.com/images/hd/black-macbook-1200-x-800-32aunj6i8jioq0un.jpg" alt="">
+                <h3>MacBook</h3>
+                <p>128GB • Negro</p>
+                <span>$1.999</span>
+            </div>
 
-  <!-- PRODUCTOS -->
-  <section id="productos" class="pagina">
+            <div class="card">
+                <img src="https://www.apple.com/newsroom/images/2025/09/introducing-apple-watch-ultra-3/article/Apple-Watch-Ultra-3-hero-250909_big.jpg.large.jpg" alt="">
+                <h3>Apple Watch Ultra 3</h3>
+                <p>128GB • verde</p>
+                <span>$799</span>
+            </div>
 
-    <h1>Productos</h1>
+        </div>
+    </section>
 
-    <p>
-      Descubrí la nueva generación de iPhone.
-    </p>
+    <section id="resenas">
 
-    <div class="productos">
+        <h2>Nuestros clientes</h2>
 
-      <div class="card">
-        <img src="">
+        <div class="reviews">
 
-        <h3>iPhone 16 Pro</h3>
+            <div class="review">
+                ⭐⭐⭐⭐⭐
+                <p>"Excelente servicio y envío rápido."</p>
+                <p>Lucia Perez</p>
+            </div>
 
-        <div class="precio">$1399</div>
-      </div>
+            <div class="review">
+                ⭐⭐⭐⭐⭐
+                <p>"Producto original y garantía oficial."</p>
+                <p>Fernando Franco</p>                
+            </div>
 
-      <div class="card">
-        <img src="">
+            <div class="review">
+                ⭐⭐⭐⭐⭐
+                <p>"Muy recomendable."</p>
+            </div>
 
-        <h3>iPhone 16</h3>
+        </div>
 
-        <div class="precio">$1199</div>
-      </div>
+    </section>
 
-    </div>
+    <section id="contacto">
 
-  </section>
+        <h2>Contáctanos</h2>
 
-  <!-- RESEÑA -->
-  <section id="reseña" class="pagina">
+        <form>
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo">
+            <textarea placeholder="Mensaje"></textarea>
+            <button>Enviar</button>
+        </form>
 
-    <h1>Reseñas</h1>
-
-    <p>
-      Potencia profesional con Apple Silicon.
-    </p>
-
-    <div class="productos">
-
-      <div class="card">
-        <img src="">
-
-        <h3>MacBook Air</h3>
-
-        <div class="precio">$1599</div>
-      </div>
-
-      <div class="card">
-        <img src="">
-
-        <h3>MacBook Pro</h3>
-
-        <div class="precio">$2499</div>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  </section>
-
-  <!-- CONTACTO -->
-  <section id="contacto" class="pagina">
-
-    <h1>Contacto</h1>
-
-    <p>
-      Email: apple@store.com
-    </p>
-
-    <p>
-      Teléfono: +54 11 1234 5678
-    </p>
-
-  </section>
+    </section>
 
     <footer>
-        <p>Felicitas Scarfo, Catalina Gonzalez, Avril Polvera y Sofia Streuli</p>
+        © 2026 MobileShop
+
+        Sofia Streuli - Felicitas Scarfo - Catalina Gonzalez - Avril Polvera
     </footer>
+
 </body>
+
 </html>
